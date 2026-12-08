@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/naineel), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Medium | 2026-12-08 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-12-08 |
 | [Cost Efficiency Variance](./practice/sql/cost-efficiency-variance) | SQL | Hard | 2026-12-07 |
 
