@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/naineel), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Medium | 2026-12-09 |
 | [Status Report](./practice/sql/status-report) | SQL | Medium | 2026-12-09 |
 | [Above Average Interactions](./practice/sql/above-average-interactions) | SQL | Medium | 2026-12-09 |
 | [Top Percentile API Tokens](./practice/sql/top-percentile-api-tokens) | SQL | Hard | 2026-12-08 |
