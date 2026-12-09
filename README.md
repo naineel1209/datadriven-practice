@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/naineel), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Alert Response Breakdown](./practice/sql/alert-response-breakdown) | SQL | Medium | 2026-12-09 |
 | [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Medium | 2026-12-09 |
 | [Status Report](./practice/sql/status-report) | SQL | Medium | 2026-12-09 |
 | [Above Average Interactions](./practice/sql/above-average-interactions) | SQL | Medium | 2026-12-09 |
