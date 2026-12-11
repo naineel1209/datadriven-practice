@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/naineel), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Merit Circle](./practice/sql/the-merit-circle) | SQL | Easy | 2026-12-11 |
 | [Users With Purchase Events](./practice/sql/users-with-purchase-events) | SQL | Easy | 2026-12-10 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-12-10 |
 | [Alert Response Breakdown](./practice/sql/alert-response-breakdown) | SQL | Medium | 2026-12-09 |
