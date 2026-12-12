@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/naineel), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Weight of a Verdict](./practice/sql/the-weight-of-a-verdict) | SQL | Medium | 2026-12-12 |
 | [Second to One](./practice/sql/second-to-one) | SQL | Medium | 2026-12-12 |
 | [Thirty Days of Shipping](./practice/sql/thirty-days-of-shipping) | SQL | Medium | 2026-12-11 |
 | [The Clean Aisle Numbers](./practice/sql/the-clean-aisle-numbers) | SQL | Medium | 2026-12-11 |
