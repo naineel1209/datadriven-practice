@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/naineel), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Server With Most Errors](./practice/sql/server-with-most-errors) | SQL | Medium | 2026-12-13 |
 | [Symmetric Reply Network](./practice/sql/symmetric-reply-network) | SQL | Hard | 2026-12-12 |
 | [The Weight of a Verdict](./practice/sql/the-weight-of-a-verdict) | SQL | Medium | 2026-12-12 |
 | [Second to One](./practice/sql/second-to-one) | SQL | Medium | 2026-12-12 |
