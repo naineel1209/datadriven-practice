@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/naineel), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [What Never Arrives](./practice/sql/what-never-arrives) | SQL | Medium | 2026-12-15 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-12-15 |
 | [Customer Full Name Concat](./practice/sql/customer-full-name-concat) | SQL | Medium | 2026-12-14 |
 | [Top 10 Batch Jobs](./practice/sql/top-10-batch-jobs) | SQL | Medium | 2026-12-14 |
