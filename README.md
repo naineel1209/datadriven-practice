@@ -15,7 +15,7 @@ Scored work from [DataDriven](https://datadriven.io/u/naineel), committed here a
 | [Both Ends of the Pipe](./practice/sql/both-ends-of-the-pipe) | SQL | Medium | 2026-12-16 |
 | [What Never Arrives](./practice/sql/what-never-arrives) | SQL | Medium | 2026-12-15 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-12-15 |
-| [Customer Full Name Concat](./practice/sql/customer-full-name-concat) | SQL | Medium | 2026-12-14 |
+| [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-12-14 |
 | [Top 10 Batch Jobs](./practice/sql/top-10-batch-jobs) | SQL | Medium | 2026-12-14 |
 | [Big Hello, Big Goodbye](./practice/sql/big-hello-big-goodbye) | SQL | Hard | 2026-12-13 |
 | [The Same Aisle](./practice/sql/the-same-aisle) | SQL | Medium | 2026-12-13 |
