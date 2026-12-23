@@ -30,7 +30,7 @@ Scored work from [DataDriven](https://datadriven.io/u/naineel), committed here a
 | [Users With Purchase Events](./practice/sql/users-with-purchase-events) | SQL | Easy | 2026-12-10 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-12-10 |
 | [Alert Response Breakdown](./practice/sql/alert-response-breakdown) | SQL | Medium | 2026-12-09 |
-| [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Medium | 2026-12-09 |
+| [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-12-09 |
 | [Status Report](./practice/sql/status-report) | SQL | Medium | 2026-12-09 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-12-09 |
 | [Top Percentile API Tokens](./practice/sql/top-percentile-api-tokens) | SQL | Hard | 2026-12-08 |
