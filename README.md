@@ -31,7 +31,7 @@ Scored work from [DataDriven](https://datadriven.io/u/naineel), committed here a
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-12-10 |
 | [Sleepless on Call](./practice/sql/sleepless-on-call) | SQL | Medium | 2026-12-09 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-12-09 |
-| [Status Report](./practice/sql/status-report) | SQL | Medium | 2026-12-09 |
+| [From Parts Unknown](./practice/sql/from-parts-unknown) | SQL | Medium | 2026-12-09 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-12-09 |
 | [Before the Clampdown](./practice/sql/before-the-clampdown) | SQL | Hard | 2026-12-08 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-12-08 |
