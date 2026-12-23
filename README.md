@@ -33,7 +33,7 @@ Scored work from [DataDriven](https://datadriven.io/u/naineel), committed here a
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-12-09 |
 | [Status Report](./practice/sql/status-report) | SQL | Medium | 2026-12-09 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-12-09 |
-| [Top Percentile API Tokens](./practice/sql/top-percentile-api-tokens) | SQL | Hard | 2026-12-08 |
+| [Before the Clampdown](./practice/sql/before-the-clampdown) | SQL | Hard | 2026-12-08 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-12-08 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-12-08 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-12-08 |
