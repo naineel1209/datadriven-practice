@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/naineel), committed here a
 |---|---|---|---|
 | [Bookends](./practice/sql/bookends) | SQL | Hard | 2026-12-20 |
 | [The Breaking Hours](./practice/sql/the-breaking-hours) | SQL | Hard | 2026-12-17 |
-| [Campaign Revenue Totals](./practice/sql/campaign-revenue-totals) | SQL | Easy | 2026-12-17 |
+| [The Price of Attention](./practice/sql/the-price-of-attention) | SQL | Easy | 2026-12-17 |
 | [Still Holding the Keys](./practice/sql/still-holding-the-keys) | SQL | Hard | 2026-12-16 |
 | [Both Ends of the Pipe](./practice/sql/both-ends-of-the-pipe) | SQL | Medium | 2026-12-16 |
 | [What Never Arrives](./practice/sql/what-never-arrives) | SQL | Medium | 2026-12-15 |
