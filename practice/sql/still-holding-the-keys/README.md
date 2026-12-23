@@ -1,8 +1,8 @@
-# 7-Day Token Retention
+# Still Holding the Keys
 
-*Premium tokens, day by day.*
+*Seven days can end write access*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/7_day_token_retention)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/still_holding_the_keys)
 
 ## How it went
 
