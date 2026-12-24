@@ -38,7 +38,7 @@ Scored work from [DataDriven](https://datadriven.io/u/naineel), committed here a
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-12-08 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-12-08 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-12-08 |
-| [Cost Efficiency Variance](./practice/sql/cost-efficiency-variance) | SQL | Hard | 2026-12-07 |
+| [The Usual Damage](./practice/sql/the-usual-damage) | SQL | Hard | 2026-12-07 |
 
 <!-- datadriven:index:end -->
 
