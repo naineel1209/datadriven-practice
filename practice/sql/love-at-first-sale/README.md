@@ -1,8 +1,8 @@
-# The Clean Aisle Numbers
+# Love at First Sale
 
-*Clear the noise. What did each category actually earn?*
+*Your second order changes nothing*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/the_clean_aisle_numbers)
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/love_at_first_sale)
 
 ## How it went
 
