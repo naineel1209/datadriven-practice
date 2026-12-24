@@ -21,7 +21,7 @@ Scored work from [DataDriven](https://datadriven.io/u/naineel), committed here a
 | [Big Hello, Big Goodbye](./practice/sql/big-hello-big-goodbye) | SQL | Hard | 2026-12-13 |
 | [The Same Aisle](./practice/sql/the-same-aisle) | SQL | Medium | 2026-12-13 |
 | [Trouble in the Fleet](./practice/sql/trouble-in-the-fleet) | SQL | Easy | 2026-12-13 |
-| [Symmetric Reply Network](./practice/sql/symmetric-reply-network) | SQL | Hard | 2026-12-12 |
+| [Per My Last Message](./practice/sql/per-my-last-message) | SQL | Hard | 2026-12-12 |
 | [The Weight of a Verdict](./practice/sql/the-weight-of-a-verdict) | SQL | Medium | 2026-12-12 |
 | [Second to One](./practice/sql/second-to-one) | SQL | Medium | 2026-12-12 |
 | [Thirty Days of Shipping](./practice/sql/thirty-days-of-shipping) | SQL | Medium | 2026-12-11 |
