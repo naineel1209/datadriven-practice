@@ -1,6 +1,6 @@
 # Still Holding the Keys
 
-*Seven days can end write access*
+*7 days can end write access*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/still_holding_the_keys)
 
